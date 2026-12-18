@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.markshield/
+quarantine/
+*.quarantined
+*.log
+.env
+*.key
+*.pem
+*.pfx

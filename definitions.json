@@ -1,0 +1,8 @@
+{
+  "version": "2026.12.18.1",
+  "updated_at": "2026-12-18T22:28:00Z",
+  "known_bad_sha256": [
+    "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f"
+  ],
+  "notes": "Prototype definitions. This is a tiny local list, not a commercial threat-intelligence database."
+}
