@@ -1,5 +1,9 @@
 # MarkShield Security — open-source prototype
 
+## Download
+
+**[Download MarkShield.exe (latest release)](https://github.com/malleyom1-design/markshield-security/releases/latest)** - no Python needed. The EXE is unsigned, so Windows SmartScreen may warn on first run. This is a prototype: keep Microsoft Defender or another mature antivirus enabled.
+
 MarkShield is a working desktop security prototype for Windows, macOS and Linux.
 It provides:
 
